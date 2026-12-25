@@ -1,0 +1,11 @@
+workspace:
+  id: 41593f40-e311-4d3b-81e2-8b8f0b7233c6
+
+localResources:
+  specs:
+    - ../openapi.json
+    - ../src/schema.gql
+    - ../postman/specs/New Specification/New Specification.json
+resourceNameMappings:
+  specs:
+    - ../postman/specs/New Specification/New Specification.json: New Specification

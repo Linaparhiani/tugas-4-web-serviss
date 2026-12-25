@@ -1,0 +1,38 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+"""
+A date-time string at UTC, such as 2019-12-03T09:54:33Z, compliant with the date-time format.
+"""
+scalar DateTime
+
+type DestinasiGraphQL {
+  hargaTiket: Float!
+  id: Int!
+  kategori: String!
+  nama: String!
+  ulasan: [UlasanGraphQL!]!
+}
+
+type Mutation {
+  hapusDestinasi(id: Int!): Boolean!
+  tambahDestinasi(hargaTiket: Float!, kategori: String!, nama: String!): DestinasiGraphQL!
+  tambahUlasan(destinasiId: Int!, komentar: String!, namaPengulas: String!, nilai: Int!): UlasanGraphQL!
+  ubahDestinasi(hargaTiket: Float, id: Int!, kategori: String, nama: String): DestinasiGraphQL!
+}
+
+type Query {
+  destinasi(id: Int!): DestinasiGraphQL
+  semuaDestinasi: [DestinasiGraphQL!]!
+  semuaUlasan(destinasiId: Int!): [UlasanGraphQL!]!
+}
+
+type UlasanGraphQL {
+  destinasiId: Int!
+  dibuatPada: DateTime!
+  id: Int!
+  komentar: String!
+  namaPengulas: String!
+  nilai: Int!
+}
